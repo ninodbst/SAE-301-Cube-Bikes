@@ -1,0 +1,702 @@
+/* BADGES */
+.badgeRow {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.badgeRow p {
+    font-size: 8px;
+    font-weight: 800;
+    padding: 2px 4px;
+    letter-spacing: 0.5px;
+    border: 1px solid black;
+    font-style: italic;
+    margin: 0;
+}
+
+#badgeNew {
+    background-color: black;
+    color: white;
+}
+
+#badgeSeason {
+    background-color: transparent;
+    color: black;
+}
+
+/* NOM ARTICLE */
+.productHeader h1 {
+    font-size: 36px;
+    font-weight: 700;
+    font-style: italic;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin: 0 0 5px 0;
+}
+
+/* SPECS */
+.specsRow {
+    display: inline-flex;
+    width: fit-content;
+    
+    background-color: #f7f6f6;
+    padding: 0px 10px;
+
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+
+    gap: 10px;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1;
+
+}
+
+.separateur {
+    font-weight: 300;
+    margin: 0 12px;
+    font-size: 14px;
+    position: relative;
+}
+
+/* TAILLE */
+.sizeSection {
+    margin-bottom: 30px;
+}
+
+.sizeHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 10px;
+}
+
+.sizeHeader h3 {
+    font-size: 16px;
+    font-weight: 800;
+    font-style: italic;
+    margin: 0;
+}
+
+.sizeHeader a {
+    color: black;
+    text-decoration: underline;
+    font-weight: 600;
+    font-size: 11px;
+}
+
+#sizeButtons {
+    display:flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.sizeOption {
+    cursor: pointer;
+    position: relative;
+    margin: 0;
+}
+
+.sizeOption input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.sizeOption p {
+    display: block;
+    padding: 10px 25px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+
+    font-weight: 700;
+    font-size: 14px;
+    color: black;
+    background: #fff;
+    transition: all 0.2s ease;
+    margin: 0;
+}
+
+.sizeOption:hover p {
+    border-color: black;
+}
+
+.sizeOption input[type="radio"]:checked + p {
+    border-color: black;
+    background-color: white;
+    box-shadow: inset 0 0 0 1px black;
+}
+
+/* PRIX */
+.priceSection {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.price {
+    font-size: 30px;
+    font-weight: 900;
+    font-style: italic;
+    color: black;
+    display: block;
+    margin: 0;
+}
+
+/* DISPONIBILITÉ */
+#dispoSection {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #333;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.dispoRow {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.textGreen {
+    color:#6cbf48;
+}
+
+.textRed {
+    color: #e30613;
+}
+
+.infoIcon {
+    margin-left: 8px;
+    color: #bbb; 
+    cursor: help;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s ease;
+}
+
+.infoIcon:hover {
+    color: #333;
+}
+
+/* BOUTONS PANIER ET DISPOS */
+.actionButtons {
+    margin-top: 25px;
+    margin-bottom: 25px;
+    display:flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+}
+
+.actionButtons .panierAndDispoButton {
+    display: block;
+    width: 100%;
+    padding: 18px 0px;
+    border: 1px solid black;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+
+    transform: skewX(-20deg);
+
+    font-weight: 800;
+    font-size: 14px;
+    font-style: italic;
+    transition: all 0.3s ease;
+}
+
+.panierAndDispoButton:hover {
+    text-decoration: underline;
+}
+
+#blackButton {
+    background-color: black;
+    color: white;
+}
+
+#whiteButton {
+    background-color: white;
+}
+
+#whiteButton:hover {
+    text-decoration: underline;
+}
+
+/* VARIANTES */
+#varianteSection {
+    margin-top: 20px;
+}
+
+#varianteSection h3 {
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.row {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.row span {
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+#cadreButtonsContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.cadreOption {
+    position: relative;
+    cursor: pointer;
+    margin: 0;
+    display: inline-block;
+}
+
+.cadreOption input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.cadreVisuel { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px; 
+    height: 80px;
+    
+    background-color: white;
+    border: 1px solid #ccc;
+
+    border-radius: 8px !important; 
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: black;
+    text-transform: capitalize; 
+    transition: all 0.2s ease;
+}
+
+.cadreOption:hover .cadreVisuel {
+    border-color: black;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.cadreOption input[type="radio"]:checked + .cadreVisuel {
+    border: 2px solid black !important;
+    font-weight: 800;
+
+    transform: none; 
+    box-shadow: none;
+}
+
+.cadreOption input[type="radio"]:focus-visible + .cadreVisuel {
+    outline: 2px solid black;
+    outline-offset: 2px;
+}
+
+/* COULEURS */
+#colorButtonsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.colorOption {
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+.colorOption input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.colorCircle {
+    display: block;
+    width: 32px;
+    height: 32px;
+    
+    border-radius: 50% !important; 
+    
+    border: 1px solid #ddd; 
+    
+    transition: all 0.2s ease;
+}
+
+.colorOption input[type="radio"]:checked + .colorCircle {
+    transform: scale(1.1);
+    border: 2px solid white; 
+    box-shadow: 0 0 0 2px black;/
+}
+
+/* BATTERIES */
+.batterieButtons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.batterieOption {
+    cursor: pointer;
+    position: relative;
+    margin: 0;
+}
+
+.batterieOption input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.batterieOption p {
+    display: block;
+    padding: 10px 25px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: black;
+    background: #fff;
+    
+    transition: all 0.2s ease;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.batterieOption:hover p {
+    border-color: black;
+}
+
+.batterieOption input[type="radio"]:checked + p {
+    border-color: black;
+    background-color: white;
+    box-shadow: inset 0 0 0 1px black; 
+}
+
+.batterieOption input[type="radio"]:focus-visible + p {
+    outline: 2px solid black;
+    outline-offset: 2px;
+}
+
+/* ACCESSOIRES CORRESPONDANTS */
+.accessoireSection {
+    margin-top: 30px;
+}
+
+.accessoiresSection h3 {
+    font-size: 16px;
+    font-style: italic;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.accessoireGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); 
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.accessoireCard {
+    background-color: white;
+    border-radius: 4px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+}
+
+.accessoireImage {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.accessoireImage img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.accessoireName {
+    font-size: 12px;
+    font-weight: 800;
+    font-style: italic;
+    text-transform: uppercase;
+    color: black;
+    text-decoration: none;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    display: block;
+    
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.accessoirePrice {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 15px;
+}
+
+.accessoireButton {
+    display: block;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 8px 0;
+    
+    font-size: 10px;
+    font-weight: 800;
+    font-style: italic;
+    text-transform: uppercase;
+    
+    transform: skewX(-20deg);
+    transition: background-color 0.2s;
+}
+
+.accButton:hover {
+    background-color: #333;
+    text-decoration: none;
+}
+
+.popup-validation {
+    position: fixed;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    z-index: 1000;
+    text-align: center;
+    border: 1px solid #ddd;
+    min-width: 300px;
+}
+
+.popup-actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.btn-link {
+    font-weight: bold;
+    color: black;
+    text-decoration: underline;
+}
+
+.btn-close {
+    color: #666;
+    font-size: 0.9em;
+    text-decoration: none;
+}
+
+/* MODALE DISPOS MAGASINS */
+.modaleOverlay {
+    display: none; 
+    position: fixed;
+    z-index: 2147483647;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5); 
+    align-items: center;
+    justify-content: center;
+    font-family: 'DIN Next', 'Roboto', sans-serif;
+    animation: fadeIn 0.3s ease;
+}
+
+.modaleOverlay.active {
+    display: flex;
+}
+
+.modaleContent {
+    background-color: #fff;
+    width: 95%;
+    max-width: 800px;
+    height: 90vh;
+    max-height: 800px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    position: relative; 
+    border-radius: 0;
+}
+
+.modaleHeader {
+    padding: 25px 40px;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.modaleHeader h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 900;
+    font-style: italic;
+    text-transform: uppercase;
+    color: #000;
+    letter-spacing: 0.5px;
+}
+
+.closeModale {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 32px;
+    color: #999;
+    cursor: pointer;
+    font-weight: 300;
+    line-height: 1;
+    transition: color 0.3s;
+}
+
+.closeModale:hover {
+    color: #000;
+}
+
+.modaleBody {
+    padding: 30px 40px;
+    overflow-y: auto; 
+    flex-grow: 1;
+}
+
+.barreRecherche {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.barreRecherche input {
+    width: 100%;
+    padding: 15px 45px 15px 15px;
+    border: 1px solid #ddd;
+    font-size: 0.95rem;
+    color: #333;
+    outline: none;
+    background-color: #fff;
+    border-radius: 0;
+}
+
+.barreRecherche input:focus {
+    border-color: #000;
+}
+
+.barreRecherche .search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #000;
+    pointer-events: none;
+}
+
+.onglets {
+    display: flex;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 25px;
+}
+
+.onglet {
+    flex: 1;
+    text-align: center;
+    padding: 15px 0;
+    font-weight: 800;
+    font-style: italic;
+    color: #ccc;
+    cursor: pointer;
+    font-size: 1.1rem;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s;
+}
+
+.onglet:hover {
+    color: #666;
+}
+
+.onglet.active {
+    color: #000;
+    border-bottom: 3px solid #00aeef;
+}
+
+.listeMagasins {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.magasinItem {
+    border-top: 1px solid #eee;
+    padding: 25px 0;
+}
+
+.magasinItem:last-child {
+    border-bottom: 1px solid #eee;
+}
+
+.magasinItem h3 {
+    font-size: 1.1rem;
+    font-weight: 900;
+    font-style: italic;
+    text-transform: uppercase;
+    margin: 0 0 10px 0;
+    color: #000;
+}
+
+.magasinDetails {
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.magasinDetails p {
+    margin: 3px 0;
+}
+
+.noMagasin {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-style: italic;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
